@@ -1,5 +1,5 @@
 ### Hi there 👋
 
-- 🔭 Working as a Software Engineer [@mistralai](https://mistral.ai/)
+- 🔭 Research engineer [@mistralai](https://mistral.ai/) // sandboxes
 - 📫 am1kZWxpZ25vbkBnbWFpbC5jb20=
 - 🌐 https://jean-malo.com
